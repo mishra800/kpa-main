@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>EPA - EVOLVE professional Alliance  - About page </title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+ <link href="assets/img/service-image.jpeg" rel="icon">
+  <link href="assets/img/service-image.jpeg" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  
+  ======================================================== -->
+</head>
+
+<body class="about-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="epa d-flex align-items-center me-auto me-xl-0">
+  <img src="assets/img/logo-new-removebg-preview.png" alt="EPA Logo" class="img-fluid epa" style="width: 200px; height: auto;">
+</a>
+<!-- ✅ Reminder Popup (Advanced Compact Version) -->
+<div id="reminderPopup" class="reminder-popup">
+  <div class="reminder-box">
+    <h3 class="text-green-700 font-semibold text-sm mb-1">💬 Free Consultation</h3>
+    <p class="text-gray-700 text-[11px] mb-2 leading-tight">
+      Get expert <span class="text-blue-600 font-medium">U.S.</span> & 
+      <span class="text-green-600 font-medium">India</span> tax help today!
+    </p>
+
+    <!-- 🌍 Services -->
+    <div class="grid grid-cols-2 gap-1 text-left text-[10px] mb-2">
+      <div class="border-l-2 border-blue-400 pl-2">
+        <p class="font-semibold text-blue-700 text-xs">U.S. Tax</p>
+        <ul class="list-disc ml-3 leading-tight text-gray-700">
+          <li>IRS Filing</li>
+          <li>Bookkeeping</li>
+        </ul>
+      </div>
+      <div class="border-l-2 border-green-400 pl-2">
+        <p class="font-semibold text-green-700 text-xs">India Tax</p>
+        <ul class="list-disc ml-3 leading-tight text-gray-700">
+          <li>ITR Filing</li>
+          <li>GST & TDS</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex justify-center gap-2">
+      <button id="bookNowBtn"
+              class="px-2.5 py-1 bg-green-600 text-white rounded-full text-[10px] hover:bg-green-700 transition flex items-center gap-1 shadow-md">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+             class="w-3 h-3"> Book
+      </button>
+      <button id="closeReminder"
+              class="px-2 py-1 border border-gray-300 rounded-full text-[10px] text-gray-600 hover:bg-gray-100 transition">
+        ✕
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 🎨 Styling -->
+<style>
+  .reminder-popup {
+    display: none;
+    position: fixed;
+    bottom: 12px;
+    right: 15px;
+    z-index: 9999;
+    animation: slideUp 0.6s ease;
+  }
+
+  .reminder-box {
+    background: linear-gradient(135deg, #ffffff, #f7faff);
+    border-radius: 14px;
+    padding: 10px 12px;
+    width: 210px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    animation: fadeIn 0.4s ease, vibrate 0.3s ease-in-out 1;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  /* Gentle vibration for mobile */
+  @keyframes vibrate {
+    0%, 100% { transform: translate(0); }
+    25% { transform: translateX(-1px); }
+    50% { transform: translateX(1px); }
+    75% { transform: translateX(-1px); }
+  }
+
+  @media (max-width: 768px) {
+    .reminder-popup {
+      bottom: 8px;
+      right: 8px;
+    }
+    .reminder-box {
+      width: 180px;
+      padding: 8px 10px;
+      font-size: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+  }
+</style>
+
+<!-- ✅ Script -->
+<script>
+  const reminderPopup = document.getElementById("reminderPopup");
+  const closeReminder = document.getElementById("closeReminder");
+  const bookNowBtn = document.getElementById("bookNowBtn");
+
+  // 🔔 Optional sound effect (subtle)
+  const playSound = () => {
+    const audio = new Audio("https://cdn.pixabay.com/audio/2022/03/15/audio_6c9d0f4bb0.mp3");
+    audio.volume = 0.2;
+    audio.play();
+  };
+
+  function showReminder() {
+    reminderPopup.style.display = "block";
+    playSound();
+  }
+
+  closeReminder.addEventListener("click", () => {
+    reminderPopup.style.display = "none";
+  });
+
+  bookNowBtn.addEventListener("click", () => {
+    window.open("https://wa.me/919099909905?text=Hello! I’d like to book a free consultation for tax services.", "_blank");
+    reminderPopup.style.display = "none";
+  });
+
+  // 🔁 Show every 10 seconds if closed
+  setInterval(() => {
+    if (reminderPopup.style.display === "none") {
+      showReminder();
+    }
+  }, 10000);
+
+  // 🚀 Show first reminder after 10 sec
+  setTimeout(showReminder, 10000);
+</script>
+
+<style>
+.epa {
+  max-height: 150px;
+  height: auto;
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .epa {
+    max-height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .epa {
+    max-height: 100px;
+  }
+}
+
+
+</style>
+
+    <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="/index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us </a></li>
+          <li><a href="US.html">US Tax Services</a></li>
+          <li><a href="indian.html">India Tax Services</a></li>
+      
+          <li><a href="why.html">Why Choose Us</a></li>
+          <li class="dropdown"><a href="testinomal.html"><span>Testimonials</span> </a>
+            <ul>
+              
+             
+             
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    <div class="header-social-links">
+       <a href="https://www.youtube.com/@evolveprofessionalalliencellp" class="youtube" target="_blank">
+  <i class="bi bi-youtube"></i>
+</a>
+
+
+        <a href="https://www.instagram.com/evolve_professional_allience_/?igsh=MXY4cTBvODF4d2huOA%3D%3D&utm_source=qr#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/evolve-professional-alliance/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+ 
+<!---end of this page -->
+ <main class="main">
+
+  <!-- About Section -->
+  <section id="about" class="about-section position-relative py-5">
+
+    <div class="container position-relative">
+      <!-- Section Title -->
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2  class="fw-bold section-heading mb-3 background-color">
+          About <span class="highlight">Us</span>
+        </h2>
+        <p class="section-subtitle mx-auto" style="max-width: 700px;">
+          We are a team of Qualified Enrolled Agents and Chartered Accountants with professional experience from Big 4 and mid-tier accounting firms, bringing extensive expertise in U.S. Taxation for High-Net-Worth Individuals (HNIs) and Business Taxes.
+        </p>
+      </div>
+
+      <!-- About Content -->
+      <div class="row align-items-center gy-4" data-aos="fade-up" data-aos-delay="100">
+        <!-- Left Image -->
+        <div class="col-lg-5 text-center">
+          <div class="about-img-wrapper">
+            <img loading="lazy" src="assets/img/image home.webp" alt="Professional Tax Experts" class="img-fluid rounded-3 shadow about-img">
+          </div>
+        </div>
+
+        <!-- Right Text -->
+        <div class="col-lg-7">
+          <h3 class="fw-semibold section-subheading mb-3">
+            Trusted <span class="highlight">US & India</span> Tax Expertise
+          </h3>
+          <p class="text-secondary mb-4">
+            With a team of experienced <strong>Chartered Accountants (CA)</strong>, <strong>US CPAs</strong>, and <strong>Enrolled Agents</strong>, we provide complete U.S. and India tax management solutions — from filing and compliance to audit support and advisory.
+          </p>
+
+          <!-- Info Cards with Badges -->
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="info-card">
+                <i class="bi bi-building-check-fill text-primary"></i>
+                <div class="info-text"><strong>Founded:</strong> 2025</div>
+                <span class="card-badge">🏆</span>
+              </div>
+              <div class="info-card">
+                <i class="bi bi-geo-alt-fill text-primary"></i>
+                <div class="info-text"><strong>Headquarters:</strong> Hyderabad, India</div>
+                <span class="card-badge">📍</span>
+              </div>
+              <div class="info-card">
+                <i class="bi bi-people-fill text-primary"></i>
+                <div class="info-text"><strong>Clients Served:</strong> 100+</div>
+                <span class="card-badge">👥</span>
+              </div>
+              <div class="info-card">
+                <i class="bi bi-headset text-primary"></i>
+                <div class="info-text"><strong>Support:</strong> 24/7 Global</div>
+                <span class="card-badge">💬</span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-card">
+                <i class="bi bi-envelope-fill text-primary"></i>
+                <div class="info-text"><strong>Email:</strong> info@evolvepa.in</div>
+                <span class="card-badge">✉️</span>
+              </div>
+              <div class="info-card">
+                <i class="bi bi-telephone-fill text-primary"></i>
+                <div class="info-text"><strong>Phone:</strong> +91 80966 18260</div>
+                <span class="card-badge">📞</span>
+              </div>
+              <div class="info-card">
+                <i class="bi bi-award-fill text-primary"></i>
+                <div class="info-text"><strong>Certifications:</strong> CPA | EA | CA</div>
+                <span class="card-badge">🏅</span>
+              </div>
+              <div class="info-card">
+                <i class="bi bi-clock-fill text-primary"></i>
+                <div class="info-text"><strong>Response Time:</strong> Under 24 Hours</div>
+                <span class="card-badge">⏱️</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-secondary mt-4">
+            We take pride in offering accurate and timely tax solutions to individuals and businesses across borders — ensuring transparency, compliance, and peace of mind.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CSS -->
+<style>
+.about-section {
+  background: #f5f7fa;
+  padding: 80px 0;
+}
+
+/* Section Heading */
+.section-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 1px;
+}
+.section-heading::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: #007bff;
+  border-radius: 2px;
+}
+.section-heading .highlight { color: #007bff; }
+
+/* Subheadings */
+.section-subheading { font-size: 1.5rem; font-weight: 600; }
+.section-subheading .highlight { color: #007bff; }
+
+/* About image */
+.about-img-wrapper {
+  overflow: hidden;
+  border-radius: 20px;
+  transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+.about-img-wrapper:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Info Cards with badges */
+.info-card {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(145deg, #ffffff, #e6e9f0);
+  padding: 15px 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  position: relative;
+  box-shadow: 4px 4px 15px rgba(0,0,0,0.05), -4px -4px 15px rgba(255,255,255,0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.info-card i { font-size: 1.5rem; margin-right: 15px; }
+.info-card:hover { transform: translateY(-5px); box-shadow: 6px 6px 20px rgba(0,0,0,0.1), -6px -6px 20px rgba(255,255,255,0.8); }
+
+/* Badge styling */
+.card-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #007bff;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 5px 8px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.info-card:hover .card-badge { transform: scale(1.2); box-shadow: 0 6px 15px rgba(0,0,0,0.25); }
+
+/* Scroll fade-in */
+.fade-in { opacity:1 !important; transform:translateY(0) !important; transition: all 1s ease-out; }
+[data-aos] { opacity:0; transform: translateY(20px); }
+
+/* Responsive */
+@media (max-width:991px){ .about-section{text-align:center;} .about-img-wrapper{max-width:80%; margin:0 auto 20px;} }
+@media (max-width:575px){ .section-heading{font-size:1.6rem;} .section-subheading{font-size:1.3rem;} }
+</style>
+
+<!-- JS for scroll fade-in -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const elements = document.querySelectorAll('[data-aos]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) entry.target.classList.add('fade-in');
+    });
+  }, { threshold: 0.2 });
+  elements.forEach(el => observer.observe(el));
+});
+</script>
+
+
+<!-- Expertise Section --
+<section id="expertise" class="expertise-section py-5">
+  <div class="container">
+
+    <!-- Section Title --
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="fw-bold text-primary text-uppercase mb-3">Our Expertise</h2>
+      <p class="text-muted mx-auto" style="max-width: 750px;">
+        We provide end-to-end <strong>tax, accounting, and advisory services</strong> for individuals and businesses across the U.S. and India. 
+        Our focus is on accuracy, compliance, and timely delivery — simplifying even the most complex cross-border tax scenarios.
+      </p>
+    </div>
+
+    <!-- Expertise Grid --
+    <div class="row g-4">
+
+      <!-- US Tax Services Card --
+      <div class="col-lg-6 col-md-12">
+        <div class="flip-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="flip-card-inner">
+
+            <!-- Front --
+            <div class="flip-card-front bg-gradient-primary text-white">
+              <div class="icon-circle mb-3"><i class="bi bi-flag"></i></div>
+              <h3 class="fw-bold">U.S. Tax Services</h3>
+            </div>
+
+            <!-- Back --
+            <div class="flip-card-back bg-back-light text-dark p-4">
+              <ul class="list-unstyled">
+                <li class="mb-3">
+                  <h6 class="fw-semibold"><i class="bi bi-bank text-primary me-2"></i>US Tax Filing & IRS Compliance</h6>
+                  <p class="small mb-0">Federal & state return prep, ITIN application, and IRS audit support.</p>
+                </li>
+                <li class="mb-3">
+                  <h6 class="fw-semibold"><i class="bi bi-journal-text text-primary me-2"></i>Bookkeeping & Accounting</h6>
+                  <p class="small mb-0">End-to-end bookkeeping, payroll, and financial reporting.</p>
+                </li>
+                <li>
+                  <h6 class="fw-semibold"><i class="bi bi-lightbulb text-primary me-2"></i>Advisory & Planning</h6>
+                  <p class="small mb-0">Strategic planning to optimize operations and minimize tax exposure.</p>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- India Tax Services Card --
+      <div class="col-lg-6 col-md-12">
+        <div class="flip-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="flip-card-inner">
+
+            <!-- Front --
+            <div class="flip-card-front bg-gradient-success text-white">
+              <div class="icon-circle mb-3"><i class="bi bi-building"></i></div>
+              <h3 class="fw-bold">India Tax Services</h3>
+            </div>
+
+            <!-- Back --
+            <div class="flip-card-back bg-back-light2 text-dark p-4">
+              <ul class="list-unstyled">
+                <li class="mb-3">
+                  <h6 class="fw-semibold"><i class="bi bi-cash-stack text-success me-2"></i>Income Tax Filing</h6>
+                  <p class="small mb-0">Accurate ITR filing for individuals, professionals, and businesses.</p>
+                </li>
+                <li class="mb-3">
+                  <h6 class="fw-semibold"><i class="bi bi-file-earmark-text text-success me-2"></i>GST & TDS Compliance</h6>
+                  <p class="small mb-0">GST registration, return filing, and TDS management handled efficiently.</p>
+                </li>
+                <li>
+                  <h6 class="fw-semibold"><i class="bi bi-building-gear text-success me-2"></i>Company Incorporation</h6>
+                  <p class="small mb-0">Company registration, ROC filings, and compliance setup for startups and SMEs.</p>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Styles --
+<style>
+.expertise-section {
+  background: #f9fafc;
+}
+
+.expertise-section h2 {
+  font-size: 1.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* Flip Card Container */
+.flip-card {
+  background-color: transparent;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  min-height: 300px;
+  transition: transform 0.8s ease-in-out;
+  transform-style: preserve-3d;
+  border-radius: 1rem;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+}
+
+/* Flip on Hover */
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front and Back Faces */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.flip-card-front {
+  padding: 2rem;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+  padding: 2rem;
+  /* Light background for flipped side */
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+/* Light background gradients */
+.bg-back-light {
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+}
+.bg-back-light2 {
+  background: linear-gradient(135deg, #eaf7ef, #ffffff);
+}
+
+/* Gradient backgrounds for front */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #4e9af1, #1a6ed8);
+}
+.bg-gradient-success {
+  background: linear-gradient(135deg, #28c76f, #20a148);
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  transition: transform 0.5s ease;
+}
+
+.flip-card:hover .icon-circle {
+  transform: scale(1.2) rotate(15deg);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .expertise-section { text-align: center; }
+}
+
+@media (max-width: 575px) {
+  .expertise-section h2 { font-size: 1.5rem; }
+  .icon-circle { width: 50px; height: 50px; font-size: 1.3rem; }
+}
+</style>
+
+<!-- JS Animation (Scroll Reveal) -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    easing: 'ease-in-out',
+  });
+</script>
+
+<!----for testimg ------>
+<!-- Expertise Section -->
+<section id="expertise" class="expertise-section py-5 position-relative overflow-hidden">
+  <!-- Particle background -->
+  <canvas id="particle-bg"></canvas>
+
+  <div class="container">
+
+    <!-- Section Title -->
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="fw-bold text-primary text-uppercase mb-3">Our Expertise</h2>
+      <p class="text-secondary mx-auto" style="max-width: 750px;">
+        We provide end-to-end <strong>tax, accounting, and advisory services</strong> for individuals and businesses across the U.S. and India. 
+        Our focus is on accuracy, compliance, and timely delivery — simplifying even the most complex cross-border tax scenarios.
+      </p>
+    </div>
+
+    <!-- Expertise Grid -->
+    <div class="row g-4" data-aos="fade-up" data-aos-delay="100">
+
+      <!-- US Tax Services Card -->
+      <div class="col-lg-6 col-md-12">
+        <div class="expertise-card card-3d shadow-sm rounded-4 p-4 h-100 bg-card-gradient-light" data-aos="fade-up">
+          <div class="text-center mb-4">
+            <div class="icon-circle bg-gradient-primary-light text-white mb-3">
+              <i class="bi bi-flag"></i>
+            </div>
+            <h3 class="fw-bold text-dark">U.S. Tax Services</h3>
+          </div>
+
+          <ul class="list-unstyled text-dark">
+            <li class="mb-3">
+              <h6 class="fw-semibold"><i class="bi bi-bank me-2"></i>US Tax Filing & IRS Compliance</h6>
+              <p class="small mb-0">Federal & state return prep, ITIN application, and IRS audit support.</p>
+            </li>
+            <li class="mb-3">
+              <h6 class="fw-semibold"><i class="bi bi-journal-text me-2"></i>Bookkeeping & Accounting</h6>
+              <p class="small mb-0">End-to-end bookkeeping, payroll, and financial reporting.</p>
+            </li>
+            <li>
+              <h6 class="fw-semibold"><i class="bi bi-lightbulb me-2"></i>Advisory & Planning</h6>
+              <p class="small mb-0">Strategic planning to optimize operations and minimize tax exposure.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- India Tax Services Card -->
+      <div class="col-lg-6 col-md-12">
+        <div class="expertise-card card-3d shadow-sm rounded-4 p-4 h-100 bg-card-gradient2-light" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-center mb-4">
+            <div class="icon-circle bg-gradient-success-light text-white mb-3">
+              <i class="bi bi-building"></i>
+            </div>
+            <h3 class="fw-bold text-dark">India Tax Services</h3>
+          </div>
+
+          <ul class="list-unstyled text-dark">
+            <li class="mb-3">
+              <h6 class="fw-semibold"><i class="bi bi-cash-stack me-2"></i>Income Tax Filing</h6>
+              <p class="small mb-0">Accurate ITR filing for individuals, professionals, and businesses.</p>
+            </li>
+            <li class="mb-3">
+              <h6 class="fw-semibold"><i class="bi bi-file-earmark-text me-2"></i>GST & TDS Compliance</h6>
+              <p class="small mb-0">GST registration, return filing, and TDS management handled efficiently.</p>
+            </li>
+            <li>
+              <h6 class="fw-semibold"><i class="bi bi-building-gear me-2"></i>Company Incorporation</h6>
+              <p class="small mb-0">Company registration, ROC filings, and compliance setup for startups and SMEs.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Styles -->
+<style>
+/* Section */
+.expertise-section {
+  background: linear-gradient(135deg, #f9f9f9, #e6f0ff);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Particle canvas */
+#particle-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  top: 0;
+  left: 0;
+}
+
+/* Card gradients - light versions */
+.bg-card-gradient-light {
+  background: linear-gradient(145deg, #ffffff, #dbe9ff);
+}
+.bg-card-gradient2-light {
+  background: linear-gradient(145deg, #e0f7e9, #c8f0d9);
+}
+
+/* Icon gradient light */
+.bg-gradient-primary-light {
+  background: linear-gradient(135deg, #6aa1f8, #4290e6);
+}
+.bg-gradient-success-light {
+  background: linear-gradient(135deg, #4ad68c, #2dbf6a);
+}
+
+/* Card 3D + Floating */
+.card-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 1rem;
+  cursor: pointer;
+  animation: floatCard 6s ease-in-out infinite;
+}
+.card-3d:hover {
+  transform: rotateY(8deg) rotateX(4deg) translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+@keyframes floatCard {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Icon circle */
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.card-3d:hover .icon-circle {
+  transform: scale(1.2) rotate(10deg);
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+/* Text */
+.expertise-card h3 { font-size: 1.5rem; transition: all 0.3s ease; }
+.expertise-card ul li h6 { font-size: 1rem; }
+
+/* Responsive */
+@media (max-width: 991px) { .expertise-section { text-align: center; } }
+@media (max-width: 575px) {
+  .expertise-section h2 { font-size: 1.5rem; }
+  .icon-circle { width: 50px; height: 50px; font-size: 1.3rem; }
+  .expertise-card h3 { font-size: 1.2rem; }
+}
+</style>
+
+<!-- JS: Particle Background + AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+<script>
+  AOS.init({ duration: 1200, once: true, easing: 'ease-in-out' });
+
+  /* Initialize particles.js with soft light particles */
+  particlesJS("particle-bg", {
+    "particles": {
+      "number": { "value": 40 },
+      "color": { "value": "#ffffff" },
+      "shape": { "type": "circle" },
+      "opacity": { "value": 0.05 },
+      "size": { "value": 3 },
+      "line_linked": { "enable": true, "distance": 120, "color": "#ffffff", "opacity": 0.02, "width": 1 },
+      "move": { "enable": true, "speed": 1 }
+    },
+    "interactivity": {
+      "detect_on": "canvas",
+      "events": { "onhover": { "enable": true, "mode": "repulse" }, "onclick": { "enable": true, "mode": "push" } },
+      "modes": { "repulse": { "distance": 100 } }
+    },
+    "retina_detect": true
+  });
+</script>
+
+
+<!-- ======= Footer ======= -->
+<footer id="footer" class="footer bg-dark text-light pt-5 position-relative overflow-hidden">
+
+  <div class="container">
+
+    <!-- Footer Top: Logo, About & Links -->
+    <div class="row gy-4 align-items-start">
+
+      <!-- Logo & About -->
+      <div class="col-lg-4 col-md-6 text-center text-md-start">
+        <img src="assets/img/logo-new.jpeg" alt="Tax Services Logo" class="img-fluid mb-3" style="max-width:150px;">
+        <p>
+          Providing expert US and India tax solutions. Accurate filing, timely submissions, and professional guidance for individuals and businesses.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-3 col-md-6 text-center text-md-start">
+        <h5 class="text-white fw-bold mb-3">Quick Links</h5>
+        <ul class="list-unstyled footer-links">
+          <li><i class="bi bi-chevron-right me-2"></i><a href="#hero" class="text-light text-decoration-none">Home</a></li>
+          <li><i class="bi bi-chevron-right me-2"></i><a href="#about" class="text-light text-decoration-none">About Us</a></li>
+          <li><i class="bi bi-chevron-right me-2"></i><a href="#services" class="text-light text-decoration-none">Services</a></li>
+          <li><i class="bi bi-chevron-right me-2"></i><a href="#contact" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info & Social -->
+      <div class="col-lg-5 col-md-12 text-center text-md-start">
+        <h5 class="text-white fw-bold mb-3">Contact Us</h5>
+        <p><i class="bi bi-geo-alt me-2"></i> Survey No. 64, Building Number 9, 13th Floor, Madhapur, Hyderabad, Telangana 500081</p>
+      <p>
+  <i class="bi bi-telephone me-2"></i>
+  <a href="tel:+918096618260" style="text-decoration: none; color: inherit;">
+    +91 80966 18260
+  </a>
+  <p><i class="bi bi-telephone me-2"></i> <a href="tel:+1205418202">+1 205-418-202</a></p>
+  <p><i class="bi bi-telephone me-2"></i> <a href="tel:+18554157589">+1 855-415-7589</a></p>
+
+  <p><i class="bi bi-printer me-2"></i> Fax: <a href="tel:+13072698527">+1 307-269-8527</a></p>
+
+</p>
+
+<p>
+  <i class="bi bi-envelope me-2"></i>
+  <a href="mailto:info@evolvepa.in" style="text-decoration: none; color: inherit;">
+    info@evolvepa.in
+  </a>
+</p>
+
+
+        <!-- Social Links -->
+        <div class="social-links mt-3">
+          <a href="https://www.youtube.com/@evolveprofessionalalliencellp" target="_blank"><i class="bi bi-youtube social-icon"></i></a>
+          <a href="https://www.instagram.com/evolve_professional_allience_/" target="_blank"><i class="bi bi-instagram social-icon"></i></a>
+          <a href="https://www.linkedin.com/company/evolve-professional-alliance/" target="_blank"><i class="bi bi-linkedin social-icon"></i></a>
+        </div>
+      </div>
+
+    </div><!-- End Footer Top -->
+
+    <hr class="my-4 bg-secondary">
+
+    <!-- Footer Bottom -->
+    <div class="row">
+      <div class="col text-center">
+        <p class="mb-1">&copy; 2025 <strong>Tax Services</strong>. All Rights Reserved.</p>
+        <p class="mb-0 small">
+          Designed by <a href="#" class="text-primary">Evolve Professional Alliance</a> | Contact: <a href="tel:8639407182" class="text-primary">8639407182</a>
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- ======= Footer Styles ======= -->
+<style>
+.footer {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Footer Text & Links */
+.footer p {
+  font-size: 0.9rem;
+}
+.footer .footer-links li {
+  margin-bottom: 0.5rem;
+}
+.footer .footer-links li a:hover {
+  color: #0dcaf0;
+  text-decoration: underline;
+}
+
+/* Social Links */
+.social-links a {
+  margin-right: 15px;
+  text-decoration: none;
+}
+.social-links a .social-icon {
+  font-size: 1.6rem;
+  color: #ffffff !important; /* Always white */
+  transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+}
+.social-links a:hover .social-icon {
+  color: #0dcaf0 !important; /* Hover color */
+  transform: translateY(-5px) scale(1.2);
+  text-shadow: 0 0 8px rgba(13,202,240,0.6);
+}
+
+/* Logo */
+.footer img {
+  max-width: 150px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer .social-links a .social-icon { font-size: 1.4rem; }
+  .footer img { max-width: 120px; }
+  .footer p { text-align: center; }
+  .footer .text-md-start { text-align: center !important; }
+}
+
+/* Footer Animation: subtle gradient background */
+.footer {
+  background: linear-gradient(135deg, #0b0c10, #1f2833, #0b0c10);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+</style>
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
